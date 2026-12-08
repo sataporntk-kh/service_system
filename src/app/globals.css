@@ -3,25 +3,25 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --bg: #f8fafc;
+  --bg: #fdf7fb;
   --bg-card: #ffffff;
-  --fg: #0f172a;
-  --muted: #64748b;
-  --border: #e2e8f0;
-  --accent: #2563eb;
-  --accent-soft: #dbeafe;
-  --code-bg: #0f172a;
+  --fg: #1f122b;
+  --muted: #765c85;
+  --border: #edd9ec;
+  --accent: #a21caf;
+  --accent-soft: #fae8ff;
+  --code-bg: #1e1029;
 }
 
 .dark {
-  --bg: #0b1220;
-  --bg-card: #111a2e;
-  --fg: #e2e8f0;
-  --muted: #94a3b8;
-  --border: #1e293b;
-  --accent: #60a5fa;
-  --accent-soft: #1e3a8a;
-  --code-bg: #060b16;
+  --bg: #13091d;
+  --bg-card: #1d102b;
+  --fg: #f8effa;
+  --muted: #c2a7cf;
+  --border: #38204d;
+  --accent: #e879f9;
+  --accent-soft: #581c87;
+  --code-bg: #0c0514;
 }
 
 @theme inline {
@@ -41,7 +41,10 @@ html {
 }
 
 body {
-  background: var(--bg);
+  background:
+    radial-gradient(circle at top right, color-mix(in srgb, #ec4899 10%, transparent), transparent 45%),
+    radial-gradient(circle at top left, color-mix(in srgb, #9333ea 10%, transparent), transparent 45%),
+    var(--bg);
   color: var(--fg);
   font-family: var(--font-sans);
 }
